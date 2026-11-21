@@ -1,0 +1,5 @@
+# Standard Library Only: Python 3.8+
+# No external package installations are strictly required to run FIM!
+#
+# Optional enhancement for cross-platform ANSI terminal coloring on legacy Windows terminals:
+# colorama>=0.4.6

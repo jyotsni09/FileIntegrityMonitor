@@ -1,0 +1,4 @@
+"""
+Cybersecurity Test Notes
+This file is inside a nested subdirectory to demonstrate recursive path traversal.
+"""
